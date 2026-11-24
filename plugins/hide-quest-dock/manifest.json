@@ -1,0 +1,11 @@
+{
+  "authors": [
+    {
+      "name": "ErrorNoInternet"
+    }
+  ],
+  "description": "Hides the quest dock banner above your user panel.",
+  "main": "index.js",
+  "name": "Hide Quest Dock",
+  "version": "1.0.0"
+}
